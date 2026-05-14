@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Idea Lab | The Itinerary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;family=Courier+Prime:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#e9e8e4",
+              "primary-fixed": "#d3e3ff",
+              "secondary-fixed-dim": "#e9c349",
+              "on-secondary-fixed-variant": "#574500",
+              "on-tertiary-container": "#aea18f",
+              "on-tertiary": "#ffffff",
+              "on-primary-container": "#87a4cf",
+              "secondary-fixed": "#ffe088",
+              "primary": "#002446",
+              "primary-fixed-dim": "#abc8f5",
+              "on-tertiary-fixed-variant": "#4f4537",
+              "surface-container-low": "#f4f4f0",
+              "surface-container": "#efeeea",
+              "on-tertiary-fixed": "#221a0e",
+              "tertiary-fixed": "#f0e0cc",
+              "on-secondary-fixed": "#241a00",
+              "on-error": "#ffffff",
+              "on-surface-variant": "#43474e",
+              "secondary-container": "#fed65b",
+              "tertiary-fixed-dim": "#d3c4b1",
+              "error-container": "#ffdad6",
+              "tertiary": "#2a2316",
+              "on-primary": "#ffffff",
+              "inverse-surface": "#2f312e",
+              "primary-container": "#1a3a5f",
+              "surface-bright": "#faf9f5",
+              "background": "#faf9f5",
+              "on-background": "#1b1c1a",
+              "inverse-on-surface": "#f2f1ed",
+              "inverse-primary": "#abc8f5",
+              "outline-variant": "#c3c6cf",
+              "surface-container-highest": "#e3e2df",
+              "surface": "#faf9f5",
+              "surface-dim": "#dbdad6",
+              "on-primary-fixed-variant": "#2a486e",
+              "outline": "#73777f",
+              "on-surface": "#1b1c1a",
+              "error": "#ba1a1a",
+              "surface-tint": "#426087",
+              "surface-variant": "#e3e2df",
+              "on-secondary": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-primary-fixed": "#001c39",
+              "secondary": "#735c00",
+              "on-secondary-container": "#745c00",
+              "tertiary-container": "#41382a"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Space Grotesk"],
+              "mono": ["Courier Prime"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-cursor {
+            display: inline-block;
+            width: 2px;
+            height: 1.2em;
+            background-color: #735c00;
+            margin-left: 2px;
+            vertical-align: middle;
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink {
+            from, to { background-color: transparent; }
+            50% { background-color: #735c00; }
+        }
+        .asymmetric-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary/30">
+<main class="pt-24 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Header Section -->
+<header class="mb-20">
+<div class="inline-flex items-center gap-2 mb-4 bg-surface-container px-3 py-1 rounded-sm">
+<span class="material-symbols-outlined text-secondary text-sm">science</span>
+<span class="font-mono text-sm italic">Status: Collaborative Draft v2.4</span>
+</div>
+<h1 class="text-5xl md:text-7xl font-headline font-bold text-primary tracking-tight leading-none mb-6">
+            The Idea Lab.
+        </h1>
+<p class="max-w-2xl text-lg text-on-surface-variant font-body">
+            This is where the architecture of the journey takes shape. A high-fidelity digital notebook for bridging the gap between raw concept and engineered reality.
+        </p>
+</header>
+<!-- Main Workspace: Asymmetric Layout -->
+<div class="asymmetric-grid gap-8">
+<!-- Left Column: The "Document" (Col 1-5) -->
+<div class="col-span-7 lg:col-span-4 space-y-12">
+<div class="bg-surface-container-lowest p-8 md:p-12 shadow-[0_24px_48px_-12px_rgba(27,28,26,0.06)] relative">
+<!-- Paper Texture Overlay Simulation -->
+<div class="absolute inset-0 opacity-5 pointer-events-none bg-[radial-gradient(#000_1px,transparent_1px)] [background-size:20px_20px]"></div>
+<div class="relative z-10">
+<!-- Simulated Editor Header -->
+<div class="flex items-center justify-between mb-12 border-b border-outline-variant/20 pb-4">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary font-bold">AF</div>
+<div>
+<p class="text-sm font-bold">Project Flow &amp; UX</p>
+<p class="text-xs text-on-surface-variant">Last edited 2 mins ago</p>
+</div>
+</div>
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-white bg-secondary-container flex items-center justify-center text-[10px] font-bold">JS</div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-tertiary-fixed flex items-center justify-center text-[10px] font-bold">RK</div>
+<div class="w-8 h-8 rounded-full border-2 border-white bg-primary text-white flex items-center justify-center text-[10px] font-bold">+3</div>
+</div>
+</div>
+<!-- Typing Simulation Content -->
+<article class="space-y-8">
+<section>
+<h2 class="text-2xl font-headline font-bold text-primary mb-4">I. Core User Journey</h2>
+<p class="font-mono text-secondary text-lg leading-relaxed">
+                                The user arrives at the "Departure Day" landing page. They should feel a sense of momentum, not just information overload...
+                                <span class="text-cursor"></span>
+</p>
+</section>
+<section class="pl-6 border-l-2 border-secondary/20 py-2">
+<h3 class="font-bold text-sm uppercase tracking-widest text-on-surface-variant mb-3">Decision Matrix</h3>
+<ul class="space-y-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="check_circle">check_circle</span>
+<p>Prioritize <span class="bg-secondary-fixed/50 px-1">low-latency</span> interaction over heavy hero animations.</p>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-1" data-icon="check_circle">check_circle</span>
+<p>Implement "Taped-on" elements for lateral data points.</p>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-outline-variant mt-1" data-icon="radio_button_unchecked">radio_button_unchecked</span>
+<p class="text-on-surface-variant">Finalize the Archival Typography Scale (waiting on brand assets).</p>
+</li>
+</ul>
+</section>
+<!-- Image/Artifact inside the doc -->
+<div class="my-10 -mx-4 md:-mx-8">
+<img alt="Journal on desk" class="w-full h-80 object-cover grayscale-[0.5] contrast-125 brightness-90 shadow-lg" data-alt="Close up of a leather bound journal with sketches and notes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4_sp1r0WmwbfJnShZrDw8fFGQ4kPR3wyoz_UJ38ksPPWG1MZPsX7WlD8m808UIRsQPyOcU-kzUjFFm1pHFt7T9fIsAW_wgb2mAilbHm6SrGTJSJD5BRahz75b1vvwlwImDMuTOsyyZ8AHqr0fWJkPFgz94DYJjHP2Sc82sxlG-uSFVOSI0GuB_JnInu8fH5j6JRPipzHIMW7dnTVDY0BwlfbUHLfXurbmN42DRyX6ZC0bEDdcdO6lESesM8is57ifU0ziAB2q3ME"/>
+<p class="font-mono text-xs italic mt-3 text-center text-on-surface-variant">Fig 1.1: Early structural sketches from the Field Journal.</p>
+</div>
+<section>
+<h2 class="text-2xl font-headline font-bold text-primary mb-4">II. Technical Stack Integration</h2>
+<p class="text-on-surface-variant leading-relaxed">
+                                We need to bridge the gap between the aesthetic and the performance. Leveraging Tailwind for the layout but custom SVG masks for that organic, torn-paper feel. 
+                            </p>
+<div class="mt-4 p-4 bg-surface-container font-mono text-xs text-primary-container rounded-sm overflow-x-auto">
+<code>
+                                    const journalStyle = { <br/>
+                                      asymmetry: true, <br/>
+                                      tactileLayers: 12, <br/>
+                                      primaryFont: 'Space Grotesk' <br/>
+                                    };
+                                </code>
+</div>
+</section>
+</article>
+</div>
+</div>
+</div>
+<!-- Right Column: The "Asides" (Col 6-7) -->
+<div class="col-span-7 lg:col-span-3 space-y-10">
+<!-- Pinned Note 1 -->
+<div class="bg-surface-container-lowest p-6 shadow-xl rotate-1 transform hover:rotate-0 transition-transform relative border border-outline-variant/10">
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 w-8 h-8 bg-secondary-fixed shadow-sm"></div>
+<span class="material-symbols-outlined text-secondary mb-3" data-icon="push_pin">push_pin</span>
+<h4 class="font-headline font-bold text-primary mb-2">Technical Note</h4>
+<p class="font-mono text-sm leading-relaxed italic">
+                    "Ensure the 'typewriter' effect doesn't break accessibility. Use aria-live regions for screen readers to follow the flow."
+                </p>
+</div>
+<!-- Collaborative Feedback Feed -->
+<div class="bg-surface p-6 border-l border-primary/10 space-y-6">
+<h4 class="font-headline font-bold text-sm uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="forum">forum</span>
+                    Recent Activity
+                </h4>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="w-8 h-8 shrink-0 rounded-full bg-secondary-container flex items-center justify-center text-[10px] font-bold">JS</div>
+<div class="text-sm">
+<p class="font-bold">Jordan S. <span class="font-normal text-on-surface-variant ml-2">12:15 PM</span></p>
+<p class="mt-1">I love the 'Vellum' overlay effect here. Should we apply it to the logistics section too?</p>
+<div class="mt-2 flex gap-4 text-xs font-bold text-secondary">
+<button class="hover:underline">Reply</button>
+<button class="hover:underline">Resolve</button>
+</div>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-8 h-8 shrink-0 rounded-full bg-tertiary-fixed flex items-center justify-center text-[10px] font-bold">RK</div>
+<div class="text-sm">
+<p class="font-bold">Riley K. <span class="font-normal text-on-surface-variant ml-2">Yesterday</span></p>
+<p class="mt-1">Let's keep the typewriter font restricted to these 'Idea Lab' notes. Body text stays clean Manrope for legibility.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Media Artifact -->
+<div class="relative group overflow-hidden">
+<img alt="Writing hands" class="w-full h-64 object-cover filter sepia-[0.3] brightness-90 group-hover:scale-105 transition-transform duration-700" data-alt="Person writing in a notebook with fountain pen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKXKwCWuM1dPJBfi_whnltO1P-GRo7CzWQvmw0XbSaHbB8rzsdDu_cqbFss0rrByzS7zrVc1e8tjv-_BXmbluqqrt-KysWtfn1eejQw_9y0nJPr0Wz1mPJR41jggQBx9dc4CVwfV4rO3lm5eRWIL5kJwJ6onFtoYDy-X09e7Lmeco0dX76LL3cQQ9PcjT1ZbIzAHzMCGLYyIJWQoIWixAocuYZ9-5k7mvR1RL054a27jhl_FQeBTxXETa0NdMSqyHqYlyO0doz1cI"/>
+<div class="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
+<div class="absolute bottom-4 left-4 bg-surface-container-lowest/90 backdrop-blur px-3 py-1">
+<p class="font-mono text-[10px] uppercase tracking-tighter">Ref: Organic Input Method</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Section Navigation / Chapter Break -->
+<div class="mt-32 flex flex-col md:flex-row items-center justify-between border-t border-primary/10 pt-12 gap-8">
+<div class="flex items-center gap-6">
+<a class="group flex items-center gap-3" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="arrow_back">arrow_back</span>
+<div>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant">Previous Chapter</p>
+<p class="font-headline font-bold text-primary">Where to Go</p>
+</div>
+</a>
+</div>
+<div class="h-px bg-primary/10 flex-grow mx-8 hidden md:block"></div>
+<div class="flex items-center gap-6 text-right">
+<a class="group flex flex-row-reverse items-center gap-3" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-primary transition-colors" data-icon="arrow_forward">arrow_forward</span>
+<div>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant">Up Next</p>
+<p class="font-headline font-bold text-primary">The Logistics</p>
+</div>
+</a>
+</div>
+</div>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full py-12 border-t border-[#1A3A5F]/10 bg-[#faf9f5] dark:bg-slate-950">
+<div class="w-full flex flex-col md:flex-row justify-between items-center px-12 gap-6 max-w-7xl mx-auto">
+<div class="font-headline font-bold text-[#1A3A5F] text-lg">Digital Field Journal</div>
+<div class="flex gap-8">
+<a class="text-slate-400 hover:text-[#1A3A5F] transition-colors font-mono text-sm italic" href="#">Archive</a>
+<a class="text-slate-400 hover:text-[#1A3A5F] transition-colors font-mono text-sm italic" href="#">Travel Logs</a>
+<a class="text-slate-400 hover:text-[#1A3A5F] transition-colors font-mono text-sm italic" href="#">Technical Stack</a>
+<a class="text-slate-400 hover:text-[#1A3A5F] transition-colors font-mono text-sm italic" href="#">Contact</a>
+</div>
+<p class="font-mono text-sm italic text-slate-400">© 2024 Digital Field Journal • Hand-stamped in Code</p>
+</div>
+</footer>
+</body></html>

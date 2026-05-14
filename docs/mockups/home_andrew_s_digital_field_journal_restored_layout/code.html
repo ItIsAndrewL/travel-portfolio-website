@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Andrew's Digital Field Journal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@200;300;400;500;600;700&amp;family=Courier+Prime:ital,wght@0,400;0,700;1,400&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline-variant": "#c3c6cf",
+              "inverse-surface": "#2f312e",
+              "on-tertiary": "#ffffff",
+              "on-background": "#1b1c1a",
+              "surface-container-low": "#f4f4f0",
+              "surface-container-highest": "#e3e2df",
+              "tertiary-fixed-dim": "#d3c4b1",
+              "on-surface": "#1b1c1a",
+              "surface-dim": "#dbdad6",
+              "on-secondary-fixed": "#241a00",
+              "on-secondary": "#ffffff",
+              "primary-fixed-dim": "#abc8f5",
+              "on-tertiary-fixed-variant": "#4f4537",
+              "outline": "#73777f",
+              "surface-container-high": "#e9e8e4",
+              "surface": "#faf9f5",
+              "on-tertiary-fixed": "#221a0e",
+              "error-container": "#ffdad6",
+              "surface-container-lowest": "#ffffff",
+              "tertiary": "#2a2316",
+              "secondary-container": "#fed65b",
+              "tertiary-container": "#41382a",
+              "inverse-primary": "#abc8f5",
+              "primary-fixed": "#d3e3ff",
+              "on-primary-fixed-variant": "#2a486e",
+              "on-tertiary-container": "#aea18f",
+              "primary-container": "#1a3a5f",
+              "surface-variant": "#e3e2df",
+              "on-primary-fixed": "#001c39",
+              "on-primary-container": "#87a4cf",
+              "on-secondary-container": "#745c00",
+              "on-primary": "#ffffff",
+              "on-error-container": "#93000a",
+              "tertiary-fixed": "#f0e0cc",
+              "on-secondary-fixed-variant": "#574500",
+              "on-error": "#ffffff",
+              "surface-container": "#efeeea",
+              "secondary": "#735c00",
+              "secondary-fixed": "#ffe088",
+              "error": "#ba1a1a",
+              "secondary-fixed-dim": "#e9c349",
+              "surface-bright": "#faf9f5",
+              "inverse-on-surface": "#f2f1ed",
+              "primary": "#002446",
+              "surface-tint": "#426087",
+              "on-surface-variant": "#43474e",
+              "background": "#faf9f5"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Space Grotesk"],
+              "mono": ["Courier Prime"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+        }
+        .paper-texture {
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDG-IZ4CGtXr3LHt-y1oMtE0VsPQSqQQ9gB56sxQQFEQpTpujUW8OgKjM_AgrcfiARl8-pV1iOx58mN_uxY1qounwq3DMMSLpchpycX7ZIzFh3DM0NYPG11e6CwiokYaA4ss0Xc6TE_gpdP8pPASc4JHSUvitnUDk87HQr8mBvBkG1u7uwNUdKDIQV7Kwjb25yDXKuUnL1xPkS9QlaEQbmdQvqodevvZT0M6Smh2EEjso4QEUCaMG3rQvkGSxMSGe31o6tV5OA4itk)
+        }
+        .coordinate-grid {
+            background-image: radial-gradient(circle, #73777f22 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .crosshair {
+            position: relative;
+        }
+        .crosshair::before, .crosshair::after {
+            content: '';
+            position: absolute;
+            background: #735c00;
+            opacity: 0.3;
+        }
+        .crosshair::before { width: 40px; height: 1px; left: -20px; top: 50%; }
+        .crosshair::after { height: 40px; width: 1px; top: -20px; left: 50%; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed coordinate-grid">
+<!-- Top Navigation Shell -->
+<nav class="bg-[#faf9f5]/80 dark:bg-slate-950/80 backdrop-blur-md docked full-width top-0 z-50 no-border tonal-shift bg-surface-container-low fixed w-full border-b border-outline-variant/10">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-[#1A3A5F] dark:text-blue-200 font-headline uppercase">
+                Andrew's Digital Field Journal
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<!-- Links removed per request -->
+</div>
+<button class="bg-secondary text-on-secondary px-5 py-2 rounded-sm font-headline font-bold text-xs uppercase tracking-widest hover:scale-95 active:scale-90 transition-transform">
+                Book a Call
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-6 max-w-7xl mx-auto overflow-hidden relative">
+<!-- Visual Accent: Map Marker -->
+<div class="absolute top-20 left-10 opacity-20 pointer-events-none hidden xl:block">
+<div class="w-24 h-24 border border-secondary rounded-full flex items-center justify-center animate-pulse">
+<div class="w-16 h-16 border border-secondary rounded-full flex items-center justify-center">
+<div class="w-2 h-2 bg-secondary rounded-full"></div>
+</div>
+</div>
+<p class="font-mono text-[10px] text-secondary mt-2 tracking-widest">WPT 04.22</p>
+</div>
+<!-- Hero Section: The Curator -->
+<header class="relative mb-32">
+<div class="max-w-4xl mx-auto text-center">
+<p class="font-mono text-secondary text-sm tracking-[0.3em] mb-6 uppercase">Documenting the Build / Volume 01</p>
+<h1 class="font-headline font-bold text-6xl md:text-8xl text-primary tracking-tighter leading-none mb-8">
+                    Andrew <br/> <span class="text-secondary-fixed-dim italic">Lockard</span>
+</h1>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6 mb-12">
+<span class="h-px w-12 bg-outline-variant hidden md:block"></span>
+<p class="text-xl md:text-2xl font-light text-on-surface-variant max-w-2xl">
+                        Full Stack Software Engineer &amp; Digital Archivist crafting resilient systems at the intersection of precision and exploration.
+                    </p>
+<span class="h-px w-12 bg-outline-variant hidden md:block"></span>
+</div>
+<div class="flex flex-wrap justify-center gap-4">
+<a class="bg-primary text-on-primary px-8 py-4 font-headline font-bold tracking-widest uppercase text-sm rounded-sm flex items-center gap-3 transition-all hover:translate-y-[-2px] hover:shadow-xl active:translate-y-0" href="#">
+                        Begin the Journey
+                        <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+<a class="bg-surface-container-lowest border border-outline-variant/30 text-primary px-8 py-4 font-headline font-bold tracking-widest uppercase text-sm rounded-sm transition-all hover:bg-surface-container-low" href="#">
+                        Archive
+                    </a>
+</div>
+</div>
+<!-- "Taped" Metadata Aside -->
+<div class="absolute -right-4 top-0 hidden lg:block rotate-3 p-4 bg-surface-container-lowest shadow-lg border-t-4 border-secondary/20 max-w-[200px] z-20">
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 w-12 h-6 bg-secondary/10 backdrop-blur-sm transform -rotate-2"></div>
+<p class="font-mono text-[10px] uppercase tracking-tighter text-on-surface-variant mb-2">Location Data</p>
+<p class="font-body font-bold text-xs mb-4">Remote // Lat 40.7128° N</p>
+<p class="font-mono text-[10px] uppercase tracking-tighter text-on-surface-variant mb-2">Current Status</p>
+<p class="font-body font-bold text-xs">Architecting Next-Gen Interfaces</p>
+</div>
+</header>
+<!-- Asymmetric Section Grid: The Four Realms -->
+<section class="mb-32 relative">
+<!-- Visual Accent: Crosshair Background -->
+<div class="absolute -left-10 -top-10 w-20 h-20 crosshair opacity-20 hidden md:block"></div>
+<div class="absolute -right-10 -bottom-10 w-20 h-20 crosshair opacity-20 hidden md:block"></div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-px bg-outline-variant/20 border border-outline-variant/20 rounded-xl overflow-hidden shadow-sm backdrop-blur-sm">
+<!-- Home -->
+<div class="bg-surface/80 p-10 hover:bg-surface-container-lowest transition-colors group">
+<div class="flex justify-between items-start mb-16">
+<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">home</span>
+<span class="font-mono text-xs text-outline-variant italic">01</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-primary uppercase mb-4">Home</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                        The base camp. Overview of current focus, active projects, and the philosophy behind the craft.
+                    </p>
+<div class="h-0.5 w-8 bg-secondary transition-all group-hover:w-full"></div>
+</div>
+<!-- Logbook -->
+<div class="bg-surface/80 p-10 hover:bg-surface-container-lowest transition-colors group">
+<div class="flex justify-between items-start mb-16">
+<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">edit_note</span>
+<span class="font-mono text-xs text-outline-variant italic">02</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-primary uppercase mb-4">Logbook</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                        Daily field notes from the engineering front. Technical deep dives, failures, and "Aha!" moments.
+                    </p>
+<div class="h-0.5 w-8 bg-secondary transition-all group-hover:w-full"></div>
+</div>
+<!-- Archive -->
+<div class="bg-surface/80 p-10 hover:bg-surface-container-lowest transition-colors group">
+<div class="flex justify-between items-start mb-16">
+<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">inventory_2</span>
+<span class="font-mono text-xs text-outline-variant italic">03</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-primary uppercase mb-4">Archive</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                        A curated collection of completed works, past artifacts, and legacy projects built with precision.
+                    </p>
+<div class="h-0.5 w-8 bg-secondary transition-all group-hover:w-full"></div>
+</div>
+<!-- Signal -->
+<div class="bg-surface/80 p-10 hover:bg-surface-container-lowest transition-colors group">
+<div class="flex justify-between items-start mb-16">
+<span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">sensors</span>
+<span class="font-mono text-xs text-outline-variant italic">04</span>
+</div>
+<h3 class="font-headline font-bold text-2xl text-primary uppercase mb-4">Signal</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">
+                        Direct transmission. Real-time updates, curated links, and the external influences shaping the journey.
+                    </p>
+<div class="h-0.5 w-8 bg-secondary transition-all group-hover:w-full"></div>
+</div>
+</div>
+</section>
+<!-- Artifact Highlight: Contact & Connect -->
+<section class="mt-40 relative">
+<!-- Background Decoration -->
+<div class="absolute top-0 right-0 p-8 opacity-10 font-mono text-[10rem] font-bold leading-none select-none -z-10">40.7</div>
+<div class="bg-primary p-12 md:p-20 rounded-sm relative overflow-hidden">
+<!-- Abstract Grain Overlay -->
+<div class="absolute inset-0 opacity-10 pointer-events-none paper-texture"></div>
+<div class="relative z-10 flex flex-col lg:flex-row items-center lg:items-end justify-between gap-12">
+<div class="max-w-xl w-full">
+<h2 class="font-headline text-4xl md:text-6xl text-on-primary font-bold tracking-tighter mb-12">
+                            Dispatch a Message to the <span class="text-secondary-fixed">Frontier</span>.
+                        </h2>
+<div class="flex flex-col gap-6 font-mono text-on-primary text-lg md:text-xl tracking-widest uppercase">
+<a class="flex items-center gap-4 group transition-colors hover:text-secondary-fixed" href="mailto:hello@andrewlockard.dev">
+<span class="material-symbols-outlined text-2xl md:text-3xl bg-on-primary/10 p-3 rounded-full group-hover:bg-secondary-fixed/20 transition-all">mail</span>
+<span>Email</span>
+<span class="text-xs opacity-40 ml-auto group-hover:opacity-100 group-hover:translate-x-2 transition-all">ESTABLISH_LINK</span>
+</a>
+<a class="flex items-center gap-4 group transition-colors hover:text-secondary-fixed" href="#">
+<span class="material-symbols-outlined text-2xl md:text-3xl bg-on-primary/10 p-3 rounded-full group-hover:bg-secondary-fixed/20 transition-all">link</span>
+<span>LinkedIn</span>
+<span class="text-xs opacity-40 ml-auto group-hover:opacity-100 group-hover:translate-x-2 transition-all">PROFESSIONAL_FEED</span>
+</a>
+<a class="flex items-center gap-4 group transition-colors hover:text-secondary-fixed" href="#">
+<span class="material-symbols-outlined text-2xl md:text-3xl bg-on-primary/10 p-3 rounded-full group-hover:bg-secondary-fixed/20 transition-all">code</span>
+<span>GitHub</span>
+<span class="text-xs opacity-40 ml-auto group-hover:opacity-100 group-hover:translate-x-2 transition-all">REPOSITORY_ACCESS</span>
+</a>
+</div>
+</div>
+<div class="w-full md:w-auto relative group">
+<!-- Crosshair on Image -->
+<div class="absolute -top-4 -right-4 w-12 h-12 crosshair opacity-40 group-hover:opacity-100 transition-opacity"></div>
+<img class="w-full md:w-96 aspect-square object-cover rounded-sm grayscale hover:grayscale-0 transition-all duration-700 shadow-2xl md:rotate-3" data-alt="Overhead view of a minimalist workspace with a laptop and vintage notebook" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4-iyRXCbNulhSXFqhJBftuU7yGIYVIHPxCcmHvr0bO6Fz6z8JnGYN9mc25Jhzlz-j8CRITMnW1JIbx2_TR_7LFshRsB-KdpZuecTBZE6Fsw4wYPz2KqjwsFf0FhFO9UGWpecU25xjGI9aepVCMG4Zzt9cN7yashLlAKa-3FTDiwtER8dQpSyN4vWtzx6GFYe3aVMh9JiVVwByxrO6b3GOiAPAA28UT6daUHBTtvcLoPm9UNxBCg8iPHzvJSmFNdw4STTqRaL0PDk"/>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="w-full mt-20 bg-[#1A3A5F] dark:bg-slate-950 text-[#faf9f5] tonal-shift border-t border-white/5">
+<div class="w-full py-12 px-8 flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto">
+<div class="font-['Courier_Prime'] text-xs tracking-widest opacity-70">
+                © 2024 Andrew Lockard — Built with Precision
+            </div>
+<div class="flex gap-8 font-['Courier_Prime'] text-xs tracking-widest">
+<a class="opacity-70 hover:opacity-100 hover:text-[#D4AF37] transition-opacity duration-300" href="#">LinkedIn</a>
+<a class="opacity-70 hover:opacity-100 hover:text-[#D4AF37] transition-opacity duration-300" href="#">GitHub</a>
+<a class="opacity-70 hover:opacity-100 hover:text-[#D4AF37] transition-opacity duration-300 underline decoration-[#D4AF37]" href="#">Source Code</a>
+</div>
+<div class="text-[#D4AF37] font-bold font-headline tracking-widest uppercase text-[10px]">
+                Vol. 01 Edition
+            </div>
+</div>
+</footer>
+<!-- Bottom Navigation (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-safe pt-2 md:hidden bg-[#faf9f5]/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-[#1A3A5F]/10 shadow-[0_-4px_24px_-12px_rgba(0,0,0,0.1)] rounded-t-xl z-50">
+<a class="flex flex-col items-center justify-center text-[#1A3A5F] bg-[#D4AF37]/10 rounded-lg px-3 py-1 tap-highlight-transparent active:scale-95" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 tap-highlight-transparent active:scale-95" href="#">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase mt-1">Logbook</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 tap-highlight-transparent active:scale-95" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase mt-1">Archive</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 tap-highlight-transparent active:scale-95" href="#">
+<span class="material-symbols-outlined">sensors</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase mt-1">Signal</span>
+</a>
+</nav>
+</body></html>

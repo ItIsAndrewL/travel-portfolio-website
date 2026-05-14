@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Itinerary - Departure Day</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;family=Courier+Prime:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#e9e8e4",
+              "primary-fixed": "#d3e3ff",
+              "secondary-fixed-dim": "#e9c349",
+              "on-secondary-fixed-variant": "#574500",
+              "on-tertiary-container": "#aea18f",
+              "on-tertiary": "#ffffff",
+              "on-primary-container": "#87a4cf",
+              "secondary-fixed": "#ffe088",
+              "primary": "#002446",
+              "primary-fixed-dim": "#abc8f5",
+              "on-tertiary-fixed-variant": "#4f4537",
+              "surface-container-low": "#f4f4f0",
+              "surface-container": "#efeeea",
+              "on-tertiary-fixed": "#221a0e",
+              "tertiary-fixed": "#f0e0cc",
+              "on-secondary-fixed": "#241a00",
+              "on-error": "#ffffff",
+              "on-surface-variant": "#43474e",
+              "secondary-container": "#fed65b",
+              "tertiary-fixed-dim": "#d3c4b1",
+              "error-container": "#ffdad6",
+              "tertiary": "#2a2316",
+              "on-primary": "#ffffff",
+              "inverse-surface": "#2f312e",
+              "primary-container": "#1a3a5f",
+              "surface-bright": "#faf9f5",
+              "background": "#faf9f5",
+              "on-background": "#1b1c1a",
+              "inverse-on-surface": "#f2f1ed",
+              "inverse-primary": "#abc8f5",
+              "outline-variant": "#c3c6cf",
+              "surface-container-highest": "#e3e2df",
+              "surface": "#faf9f5",
+              "surface-dim": "#dbdad6",
+              "on-primary-fixed-variant": "#2a486e",
+              "outline": "#73777f",
+              "on-surface": "#1b1c1a",
+              "error": "#ba1a1a",
+              "surface-tint": "#426087",
+              "surface-variant": "#e3e2df",
+              "on-secondary": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-primary-fixed": "#001c39",
+              "secondary": "#735c00",
+              "on-secondary-container": "#745c00",
+              "tertiary-container": "#41382a"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Space Grotesk"],
+              "mono": ["Courier Prime"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .passport-texture {
+            background-image: radial-gradient(#d3c4b1 0.5px, transparent 0.5px);
+            background-size: 11px 11px;
+        }
+        .stamp-effect {
+            mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.5' numOctaves='5'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23f)'/%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<main class="pt-24 pb-24 px-6 max-w-7xl mx-auto">
+<!-- Hero Section: The Passport Cover -->
+<header class="mb-24 relative">
+<div class="flex flex-col md:flex-row gap-12 items-end">
+<div class="flex-1">
+<span class="font-mono text-secondary italic mb-4 block">Section IV: Final Review</span>
+<h1 class="text-6xl md:text-8xl font-headline font-bold text-primary leading-none tracking-tighter mb-8">
+                    Departure <br/>Day
+                </h1>
+<p class="max-w-xl text-lg text-on-surface-variant leading-relaxed">
+                    The gear is packed, the logs are signed. Before the journey ends, we document the destination reached, the paths not taken, and where the compass points next.
+                </p>
+</div>
+<div class="w-full md:w-1/3 aspect-[3/4] bg-surface-container-low rounded-lg p-8 relative overflow-hidden shadow-sm border border-outline-variant/10">
+<div class="absolute inset-0 passport-texture opacity-20"></div>
+<div class="relative z-10 h-full flex flex-col justify-between">
+<div class="border-b border-primary/20 pb-4">
+<span class="block font-mono text-xs uppercase tracking-widest text-primary/60 mb-1">Document Status</span>
+<span class="font-headline font-bold text-xl text-primary">PROJECT_FINAL_04</span>
+</div>
+<div class="flex flex-col gap-4">
+<div class="w-24 h-24 rounded-full border-4 border-secondary/30 flex items-center justify-center -rotate-12 stamp-effect">
+<span class="font-headline font-black text-secondary text-center leading-tight uppercase text-xs">Shipped<br/>2024</span>
+</div>
+</div>
+<div class="pt-4 border-t border-primary/20">
+<span class="block font-mono text-[10px] text-primary/40 uppercase">Gate 24C • Terminal Alpha</span>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- The Journey: Final Results Bento Grid -->
+<section class="mb-32">
+<div class="flex items-center gap-4 mb-12">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">landscape</span>
+<h2 class="text-3xl font-headline font-bold text-primary tracking-tight">The Journey</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+<!-- Main Stat Card -->
+<div class="md:col-span-3 bg-surface-container-lowest p-10 rounded-sm border border-outline-variant/15 flex flex-col justify-between group hover:bg-primary transition-colors duration-500">
+<div>
+<span class="font-mono text-sm text-secondary group-hover:text-secondary-fixed transition-colors italic block mb-2">Primary Objective</span>
+<h3 class="text-4xl font-headline font-bold text-primary group-hover:text-surface-container-lowest transition-colors mb-6">Digital Ecosystem Architecture</h3>
+</div>
+<div class="flex items-end justify-between">
+<div class="text-5xl font-headline font-black text-primary group-hover:text-secondary transition-colors">100%</div>
+<p class="max-w-xs text-on-surface-variant group-hover:text-surface-variant transition-colors text-right">Successfully deployed distributed infrastructure across three continents.</p>
+</div>
+</div>
+<!-- Secondary Stat -->
+<div class="md:col-span-2 bg-secondary p-10 rounded-sm flex flex-col justify-center items-center text-center">
+<span class="font-mono text-on-secondary/70 italic mb-4">Latency Reduction</span>
+<div class="text-7xl font-headline font-bold text-on-secondary mb-4">42ms</div>
+<p class="text-on-secondary/80 text-sm">Average improvement across global edge nodes.</p>
+</div>
+<!-- Technical Artifact -->
+<div class="md:col-span-2 bg-surface-container-low p-8 rounded-sm relative overflow-hidden">
+<div class="absolute -right-4 -bottom-4 opacity-5 scale-150 rotate-12">
+<span class="material-symbols-outlined text-[120px]">architecture</span>
+</div>
+<h4 class="font-headline font-bold text-primary mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">terminal</span>
+                    Final Stack
+                </h4>
+<ul class="space-y-3 font-mono text-sm text-on-surface-variant">
+<li class="flex justify-between border-b border-outline-variant/20 pb-1"><span>Frontend</span> <span class="text-primary font-bold">React/Next.js</span></li>
+<li class="flex justify-between border-b border-outline-variant/20 pb-1"><span>Deployment</span> <span class="text-primary font-bold">Vercel Edge</span></li>
+<li class="flex justify-between border-b border-outline-variant/20 pb-1"><span>Database</span> <span class="text-primary font-bold">Supabase PG</span></li>
+</ul>
+</div>
+<!-- Shipped Stamp Grid -->
+<div class="md:col-span-3 grid grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest border border-outline-variant/15 p-6 rounded-sm flex items-center gap-4">
+<div class="w-12 h-12 rounded-full border-2 border-primary/20 flex items-center justify-center font-mono text-xs rotate-6 stamp-effect text-primary">SHIP</div>
+<div>
+<span class="block font-headline font-bold text-primary">V1.0 Launch</span>
+<span class="text-xs text-on-surface-variant">March 2024</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant/15 p-6 rounded-sm flex items-center gap-4">
+<div class="w-12 h-12 rounded-full border-2 border-secondary/40 flex items-center justify-center font-mono text-xs -rotate-12 stamp-effect text-secondary">OK</div>
+<div>
+<span class="block font-headline font-bold text-primary">Audit Pass</span>
+<span class="text-xs text-on-surface-variant">April 2024</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Customs: Trade-offs & Compromises -->
+<section class="mb-32 grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+<div>
+<div class="flex items-center gap-4 mb-8">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">meeting_room</span>
+<h2 class="text-3xl font-headline font-bold text-primary tracking-tight">Customs</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-8">
+                Every journey requires declaring what was left behind. These are the technical trade-offs and intentional compromises made to ensure a timely arrival at our destination.
+            </p>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-sm text-primary">close</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-primary mb-1">Dropped WebGL Backgrounds</h4>
+<p class="text-sm text-on-surface-variant">Prioritized mobile performance and battery longevity over complex shader-based animations.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-sm text-primary">close</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-primary mb-1">Simplified Auth Flow</h4>
+<p class="text-sm text-on-surface-variant">Eschewed multi-factor biometrics for standard OAuth to lower the barrier for beta testers.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Pinned Note Artifact -->
+<div class="relative pt-8">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-8 h-8 bg-secondary/20 z-10 rotate-3"></div>
+<div class="bg-surface-container-lowest p-10 shadow-xl border border-outline-variant/5 -rotate-1 relative">
+<h4 class="font-mono italic text-secondary mb-4">Note to Self:</h4>
+<p class="font-mono text-sm leading-relaxed text-tertiary">
+                    The "perfect" build is the one that never launches. We chose speed of iteration over micro-optimizations of the CSS engine. The architecture is modular enough to swap the tailwind config later if needed. For now, we ship.
+                </p>
+<div class="mt-8 flex justify-end">
+<span class="font-mono text-xs text-primary/40 uppercase">Signed: Lead Archivist</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Next Destinations: TODOs -->
+<section class="mb-32">
+<div class="bg-primary text-on-primary p-12 md:p-20 rounded-sm relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
+<div class="relative z-10">
+<div class="flex items-center gap-4 mb-12">
+<span class="material-symbols-outlined text-secondary-fixed" style="font-variation-settings: 'FILL' 1;">explore</span>
+<h2 class="text-3xl md:text-4xl font-headline font-bold tracking-tight">Next Destinations</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="border-l border-on-primary/10 pl-6">
+<span class="block font-mono text-secondary-fixed text-xs mb-2 uppercase">Q3 2024</span>
+<h4 class="font-headline font-bold text-xl mb-3 text-surface-container-lowest">AI Integration</h4>
+<p class="text-on-primary-container text-sm leading-relaxed">Implementing semantic search across the entire project archive for faster discovery.</p>
+</div>
+<div class="border-l border-on-primary/10 pl-6">
+<span class="block font-mono text-secondary-fixed text-xs mb-2 uppercase">Q4 2024</span>
+<h4 class="font-headline font-bold text-xl mb-3 text-surface-container-lowest">Native Mobile App</h4>
+<p class="text-on-primary-container text-sm leading-relaxed">Wrapping the journal in a React Native container for offline field notes functionality.</p>
+</div>
+<div class="border-l border-on-primary/10 pl-6">
+<span class="block font-mono text-secondary-fixed text-xs mb-2 uppercase">Ongoing</span>
+<h4 class="font-headline font-bold text-xl mb-3 text-surface-container-lowest">Global Meetups</h4>
+<p class="text-on-primary-container text-sm leading-relaxed">Transitioning the digital artifacts into a series of physical printed field journals.</p>
+</div>
+</div>
+<div class="mt-20 flex flex-col md:flex-row items-center justify-between gap-8 border-t border-on-primary/10 pt-12">
+<div class="flex -space-x-4">
+<img alt="Traveler 1" class="w-12 h-12 rounded-full border-2 border-primary object-cover" data-alt="Portrait of a traveler looking at a map" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlZNNfx-Ynz2sgpjy45MWYOYWq0NDK143pLmOyJecLWH7sSKhrtroWdab667n4g9M_6MGc_f__wnFx-AdE6pNPtT28MDcpm0lf46brgvlNqzEy3DKuuiBoZ05nqYOLIXJOAeONCjii_idXbqHjNr5Wpa_3NYhDjA0QdWPMSD7JGw-M-reiTDYqgbvt5RGG5CxRJDDWVUvhcgA509ka220pI-tLtN-SKf0vidkuP6-bziaxjoJK-pNpkyX-eaJcBrKSSmPB7LTX5W8"/>
+<img alt="Traveler 2" class="w-12 h-12 rounded-full border-2 border-primary object-cover" data-alt="Portrait of a designer in a cafe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvoIj1jbbNWCvEiBT6_qYK5gr8ai2UomoNjxmNE2P2GtDp_EEtrFY3qRm8n_bWCJUI3MULS7eR2wHviZj1KUl8ut45h1ZynHer6euKMcpV9za6WBft0BE8EjQWRaHoFrIqNWC42wIpXVUhu0h5tTAi8unnot90-bzm1ZUKGuouXYo3ZvN39Az_fGbb34wDDr3lVadz0yqyPan2qd2n-GZUQRLRTRQyn3xckx8UkXfwkNIdmlQI9Bo5VyRMCHnitTQIoWTFFuAYjYY"/>
+<div class="w-12 h-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center border-2 border-primary font-bold text-xs">+12</div>
+</div>
+<p class="font-headline font-medium text-on-primary-container">Join 14 other travelers currently exploring the archives.</p>
+<button class="bg-secondary text-on-secondary px-8 py-3 rounded-sm font-headline font-bold tracking-tight hover:brightness-110 transition-all">
+                        Join the Expedition
+                    </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-[#faf9f5] dark:bg-slate-950 py-12 border-t border-[#1A3A5F]/10">
+<div class="w-full flex flex-col md:flex-row justify-between items-center px-12 gap-6 max-w-7xl mx-auto">
+<div class="font-bold text-[#1A3A5F] font-headline">The Itinerary</div>
+<div class="flex gap-8">
+<a class="font-mono text-sm italic text-slate-400 hover:text-[#1A3A5F] dark:hover:text-blue-200 opacity-80 hover:opacity-100 transition-opacity" href="#">Archive</a>
+<a class="font-mono text-sm italic text-slate-400 hover:text-[#1A3A5F] dark:hover:text-blue-200 opacity-80 hover:opacity-100 transition-opacity" href="#">Travel Logs</a>
+<a class="font-mono text-sm italic text-slate-400 hover:text-[#1A3A5F] dark:hover:text-blue-200 opacity-80 hover:opacity-100 transition-opacity" href="#">Technical Stack</a>
+<a class="font-mono text-sm italic text-slate-400 hover:text-[#1A3A5F] dark:hover:text-blue-200 opacity-80 hover:opacity-100 transition-opacity" href="#">Contact</a>
+</div>
+<div class="font-mono text-sm italic text-slate-400">© 2024 Digital Field Journal • Hand-stamped in Code</div>
+</div>
+</footer>
+</body></html>

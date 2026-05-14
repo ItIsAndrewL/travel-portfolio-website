@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Technical Inventory - Digital Field Journal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;family=Courier+Prime:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "surface-container-high": "#e9e8e4",
+              "primary-fixed": "#d3e3ff",
+              "secondary-fixed-dim": "#e9c349",
+              "on-secondary-fixed-variant": "#574500",
+              "on-tertiary-container": "#aea18f",
+              "on-tertiary": "#ffffff",
+              "on-primary-container": "#87a4cf",
+              "secondary-fixed": "#ffe088",
+              "primary": "#002446",
+              "primary-fixed-dim": "#abc8f5",
+              "on-tertiary-fixed-variant": "#4f4537",
+              "surface-container-low": "#f4f4f0",
+              "surface-container": "#efeeea",
+              "on-tertiary-fixed": "#221a0e",
+              "tertiary-fixed": "#f0e0cc",
+              "on-secondary-fixed": "#241a00",
+              "on-error": "#ffffff",
+              "on-surface-variant": "#43474e",
+              "secondary-container": "#fed65b",
+              "tertiary-fixed-dim": "#d3c4b1",
+              "error-container": "#ffdad6",
+              "tertiary": "#2a2316",
+              "on-primary": "#ffffff",
+              "inverse-surface": "#2f312e",
+              "primary-container": "#1a3a5f",
+              "surface-bright": "#faf9f5",
+              "background": "#faf9f5",
+              "on-background": "#1b1c1a",
+              "inverse-on-surface": "#f2f1ed",
+              "inverse-primary": "#abc8f5",
+              "outline-variant": "#c3c6cf",
+              "surface-container-highest": "#e3e2df",
+              "surface": "#faf9f5",
+              "surface-dim": "#dbdad6",
+              "on-primary-fixed-variant": "#2a486e",
+              "outline": "#73777f",
+              "on-surface": "#1b1c1a",
+              "error": "#ba1a1a",
+              "surface-tint": "#426087",
+              "surface-variant": "#e3e2df",
+              "on-secondary": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-primary-fixed": "#001c39",
+              "secondary": "#735c00",
+              "on-secondary-container": "#745c00",
+              "tertiary-container": "#41382a"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Space Grotesk"],
+              "mono": ["Courier Prime"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+    .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+    .paper-texture {
+        background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuDqsksxnX6tw42WiyMTNyC5mNhzK-SzbjPixHNd8US6Qpc7dzk0t9bi5DrBdOxnHHD0jBsmQU3h36yJh66HQm2LHFlQQAiLAT5mlyG2rXnq75dF_B99k1dR272F0qJdZEKWIOi2JVpvqupL2lJPyRpB-fQERyjErIKJB64tMsr-Ks6QO7r65dJVc8oR3cAKonss-A9rba0qb56hgXH980rHtQZcsva4DWAAJs0HvchS4SwcyXfUjyNmc8CT6UU6NdlfIfJxqHRpOTM)
+    }
+    .ticket-perforation {
+        background-image: radial-gradient(circle, transparent 70%, #efeeea 70%);
+        background-size: 20px 20px;
+        background-position: -10px -10px
+    }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<main class="pt-20 pb-20 px-6 max-w-7xl mx-auto overflow-hidden">
+<!-- Hero Header -->
+<header class="mb-20">
+<p class="font-mono italic text-secondary mb-2">Ref: DFJ-2024-LOGS</p>
+<h1 class="text-6xl md:text-8xl font-headline font-bold text-primary tracking-tighter leading-none mb-6">
+            Technical <br/>Inventory
+        </h1>
+<div class="h-1 w-24 bg-secondary"></div>
+</header>
+<!-- Bento Layout for Logistics Artifacts -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<!-- Tech Stack Column (Boarding Passes & Tickets) -->
+<div class="md:col-span-8 space-y-12">
+<!-- Boarding Pass: Frontend -->
+<div class="relative group">
+<div class="absolute -top-4 -left-4 bg-secondary-fixed text-on-secondary-fixed px-3 py-1 font-mono text-xs rotate-[-2deg] z-10 shadow-sm">
+                    PRIORITY BOARDING
+                </div>
+<div class="bg-surface-container-lowest border-l-8 border-primary p-0 flex flex-col md:flex-row overflow-hidden shadow-xl hover:rotate-1 transition-transform duration-500">
+<div class="p-8 flex-grow border-r border-dashed border-outline-variant relative">
+<div class="flex justify-between items-start mb-8">
+<div>
+<h3 class="font-mono text-xs text-outline uppercase tracking-widest mb-1">Passenger / Framework</h3>
+<p class="font-headline font-bold text-2xl text-primary">REACT.JS ARCHITECTURE</p>
+</div>
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="flight_takeoff">flight_takeoff</span>
+</div>
+<div class="grid grid-cols-2 gap-6">
+<div>
+<h4 class="font-mono text-[10px] text-outline uppercase">Gate / Styles</h4>
+<p class="font-bold text-lg">TAILWIND CSS</p>
+</div>
+<div>
+<h4 class="font-mono text-[10px] text-outline uppercase">Seat / State</h4>
+<p class="font-bold text-lg">14A (CONTEXT API)</p>
+</div>
+</div>
+<!-- "Torn" Corner Effect -->
+<div class="absolute bottom-0 right-0 w-8 h-8 bg-surface-container translate-x-4 translate-y-4 rotate-45 border border-outline-variant/20"></div>
+</div>
+<div class="bg-primary text-on-primary p-8 md:w-48 flex flex-col justify-between items-center text-center">
+<div class="space-y-1">
+<p class="font-mono text-[10px] opacity-70 uppercase">Boarding Time</p>
+<p class="text-2xl font-headline font-bold">08:45</p>
+</div>
+<div class="bg-white p-2 rounded-sm mt-4">
+<div class="w-24 h-24 bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-surface text-5xl" data-icon="qr_code_2">qr_code_2</span>
+</div>
+</div>
+<p class="font-mono text-[8px] mt-4 tracking-tighter">VERIFIED IMPLEMENTATION</p>
+</div>
+</div>
+</div>
+<!-- Hotel Voucher: Backend -->
+<div class="relative pl-6">
+<div class="absolute left-0 top-0 bottom-0 w-2 bg-secondary opacity-30"></div>
+<div class="bg-surface-container border border-outline-variant/30 p-10 flex flex-col md:flex-row gap-10 paper-texture shadow-md">
+<div class="md:w-1/3">
+<div class="aspect-square bg-surface-container-high overflow-hidden border-4 border-white shadow-inner mb-4">
+<img alt="Server room detail" class="w-full h-full object-cover grayscale contrast-125" data-alt="Close up of high tech server hardware" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZOj6Ccoycm5dy6uuilxF7mjw--m5urL9B6PbSEe9kSkyP9j4azkvCvCbBeaCv5isLxRNDqaWNn1wBQFkIrjaw7Ie4Y2nUGD791H0rXG-ZcgmT_brOEi-0VXLyhBqgfbKLxb3piR1HfU1OxnX2-tLn6L1Azm_Mn0bhChNP14pJAUGKZCNA4IQ0tOlWKuMNrsyr-nHbRGIzRQ4aunCToMMX7HuRxU0zkCF6zznbEc0AbQuYFdbF2jVkcpGT1XaRJJylHsIPccu5FJA"/>
+</div>
+<p class="font-mono text-[10px] italic text-center">Confirmed Booking: Node.js Instance</p>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="hotel" data-weight="fill" style="font-variation-settings: 'FILL' 1;">hotel</span>
+<h3 class="font-headline font-bold text-xl uppercase tracking-tighter">Backend Accommodation</h3>
+</div>
+<h2 class="text-4xl font-headline font-extrabold text-primary mb-6">REST API &amp; MONGO ATLAS</h2>
+<ul class="space-y-3 font-body text-sm border-t border-dashed border-outline-variant pt-6">
+<li class="flex items-center gap-3">
+<span class="w-1.5 h-1.5 bg-secondary rounded-full"></span>
+<span>Express.js Middleware Routing</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="w-1.5 h-1.5 bg-secondary rounded-full"></span>
+<span>JWT Authentication Services</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="w-1.5 h-1.5 bg-secondary rounded-full"></span>
+<span>Mongoose Schema Definitions</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Train Ticket: Deployment -->
+<div class="bg-tertiary-fixed text-on-tertiary-fixed p-6 rounded-lg flex items-center justify-between border-2 border-dashed border-on-tertiary-fixed-variant relative overflow-hidden">
+<!-- Faded Background Icon -->
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-9xl opacity-5 rotate-12" data-icon="train">train</span>
+<div class="flex-grow flex items-center gap-8">
+<div class="flex flex-col border-r border-on-tertiary-fixed-variant/20 pr-8">
+<span class="font-mono text-[10px] uppercase">Service Type</span>
+<span class="font-headline font-bold text-2xl uppercase">Vercel Edge</span>
+</div>
+<div class="flex flex-col">
+<span class="font-mono text-[10px] uppercase">Destination</span>
+<span class="font-headline font-bold text-2xl uppercase">Global CDN</span>
+</div>
+</div>
+<div class="text-right">
+<p class="font-mono text-[10px] uppercase">Platform / CI-CD</p>
+<p class="font-headline font-bold text-xl">GITHUB ACTIONS</p>
+</div>
+</div>
+</div>
+<!-- Side Instructions (Travel Guide) -->
+<aside class="md:col-span-4 space-y-10">
+<div class="bg-surface-container-low p-8 border border-outline-variant/20 rotate-1 shadow-sm relative">
+<!-- Tape Effect -->
+<div class="absolute -top-3 left-1/2 -translate-x-1/2 w-20 h-8 bg-secondary-fixed/40 backdrop-blur-sm border border-white/50 rotate-[-1deg]"></div>
+<h3 class="font-headline font-bold text-lg text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+                    Implementation Guide
+                </h3>
+<div class="space-y-8 font-mono text-sm">
+<div class="relative pl-6">
+<span class="absolute left-0 top-1 text-secondary font-bold">01.</span>
+<p class="font-bold uppercase text-xs mb-1">Check-in</p>
+<p class="text-on-surface-variant leading-relaxed italic">Clone repository and install dependencies using 'npm install' or 'yarn'.</p>
+</div>
+<div class="relative pl-6">
+<span class="absolute left-0 top-1 text-secondary font-bold">02.</span>
+<p class="font-bold uppercase text-xs mb-1">Security Screening</p>
+<p class="text-on-surface-variant leading-relaxed italic">Configure .env variables for API keys and database connections.</p>
+</div>
+<div class="relative pl-6">
+<span class="absolute left-0 top-1 text-secondary font-bold">03.</span>
+<p class="font-bold uppercase text-xs mb-1">Boarding</p>
+<p class="text-on-surface-variant leading-relaxed italic">Launch local development server with 'npm run dev'.</p>
+</div>
+<div class="relative pl-6">
+<span class="absolute left-0 top-1 text-secondary font-bold">04.</span>
+<p class="font-bold uppercase text-xs mb-1">Departure</p>
+<p class="text-on-surface-variant leading-relaxed italic">Push to main branch to trigger automated deployment via Vercel.</p>
+</div>
+</div>
+</div>
+<!-- Postcard / Note -->
+<div class="bg-white p-6 shadow-2xl rotate-[-2deg] border border-outline-variant/10">
+<img alt="Technical drawing" class="w-full h-48 object-cover mb-4" data-alt="Close up of architectural blueprints and sketches" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcdDLb8GZHJYVg4IDLQvl25jLW8nVQ8lPle2bvV-60FGrpLLcLPVKn-P1dd1gEIq_AM2AyTSHUCDiZa4o-u1YMk8IPnI3Z065fY2EtowUs42kNvQ0KBwpoOaYOwfgvbais8rISC2KQgOIPiJJg2dsycvNGId3s11bwoktcSsdN7OQdY0nt08GiUqAHjPAkS_XweiazNBvwj-nWqX8xxryqTbiAsEeP1mGN06G6UTZMA626JVQDyHp7rfbbxkJqto3wPMRDa_HkIjE"/>
+<p class="font-mono italic text-xs leading-relaxed text-on-surface-variant">
+                    "The trick isn't just having the right gear, it's knowing how to pack it so everything is accessible when you're in the field."
+                </p>
+<div class="mt-4 flex justify-end">
+<span class="font-mono font-bold text-secondary text-lg">- Lead Dev</span>
+</div>
+</div>
+<!-- "Passport Stamp" Decorative Element -->
+<div class="flex justify-center py-10">
+<div class="w-32 h-32 rounded-full border-4 border-secondary/20 flex items-center justify-center p-2 rotate-12">
+<div class="w-full h-full rounded-full border border-secondary/40 flex flex-col items-center justify-center text-center">
+<p class="font-mono text-[8px] text-secondary font-bold leading-none">IMMIGRATION</p>
+<p class="font-headline font-bold text-secondary">PROD</p>
+<p class="font-mono text-[8px] text-secondary font-bold leading-none">2024 APPROVED</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+<!-- Section Tonal Shift Divider -->
+<div class="mt-32 h-px w-full bg-gradient-to-r from-transparent via-outline-variant/30 to-transparent"></div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-[#faf9f5] dark:bg-slate-950 py-12 border-t border-[#1A3A5F]/10">
+<div class="w-full flex flex-col md:flex-row justify-between items-center px-12 gap-6 max-w-7xl mx-auto">
+<div class="font-bold text-[#1A3A5F] font-['Space_Grotesk'] text-lg">
+            The Itinerary
+        </div>
+<div class="flex space-x-8">
+<a class="text-slate-400 hover:text-[#1A3A5F] transition-all duration-300 font-mono italic text-sm" href="#">Archive</a>
+<a class="text-slate-400 hover:text-[#1A3A5F] transition-all duration-300 font-mono italic text-sm" href="#">Travel Logs</a>
+<a class="text-[#D4AF37] underline font-mono italic text-sm" href="#">Technical Stack</a>
+<a class="text-slate-400 hover:text-[#1A3A5F] transition-all duration-300 font-mono italic text-sm" href="#">Contact</a>
+</div>
+<div class="font-['Courier_Prime'] text-sm italic text-[#1A3A5F]">
+            © 2024 Digital Field Journal • Hand-stamped in Code
+        </div>
+</div>
+</footer>
+</body></html>

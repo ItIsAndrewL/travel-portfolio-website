@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;family=Courier+Prime&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary": "#ffffff",
+              "primary-fixed-dim": "#abc8f5",
+              "on-primary-container": "#87a4cf",
+              "inverse-on-surface": "#f2f1ed",
+              "tertiary-container": "#41382a",
+              "on-error": "#ffffff",
+              "secondary-fixed": "#ffe088",
+              "primary-container": "#1a3a5f",
+              "on-surface": "#1b1c1a",
+              "on-background": "#1b1c1a",
+              "surface-container-low": "#f4f4f0",
+              "on-secondary-fixed": "#241a00",
+              "inverse-primary": "#abc8f5",
+              "on-secondary": "#ffffff",
+              "surface-dim": "#dbdad6",
+              "surface-variant": "#e3e2df",
+              "error-container": "#ffdad6",
+              "outline-variant": "#c3c6cf",
+              "on-secondary-fixed-variant": "#574500",
+              "secondary-container": "#fed65b",
+              "on-tertiary-fixed": "#221a0e",
+              "secondary-fixed-dim": "#e9c349",
+              "surface-tint": "#426087",
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "primary-fixed": "#d3e3ff",
+              "primary": "#002446",
+              "tertiary-fixed-dim": "#d3c4b1",
+              "outline": "#73777f",
+              "on-primary-fixed": "#001c39",
+              "on-error-container": "#93000a",
+              "surface": "#faf9f5",
+              "surface-bright": "#faf9f5",
+              "on-tertiary-container": "#aea18f",
+              "inverse-surface": "#2f312e",
+              "surface-container": "#efeeea",
+              "secondary": "#735c00",
+              "on-surface-variant": "#43474e",
+              "tertiary": "#2a2316",
+              "on-tertiary-fixed-variant": "#4f4537",
+              "background": "#faf9f5",
+              "surface-container-highest": "#e3e2df",
+              "surface-container-high": "#e9e8e4",
+              "on-secondary-container": "#745c00",
+              "tertiary-fixed": "#f0e0cc",
+              "on-primary-fixed-variant": "#2a486e",
+              "on-primary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Space Grotesk"],
+              "mono": ["Courier Prime"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .paper-texture {
+            background-image: radial-gradient(#d3c4b1 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-secondary-fixed">
+<!-- Updated TopNavBar based on COMPONENTS_13 -->
+<header class="bg-[#faf9f5]/80 dark:bg-slate-950/80 backdrop-blur-md fixed top-0 w-full z-50">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-[#1A3A5F] dark:text-blue-200 font-headline">
+            Andrew's Digital Field Journal
+        </div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-['Space_Grotesk'] font-bold tracking-tight uppercase text-sm text-slate-500 hover:text-[#D4AF37] transition-all duration-300" href="#">Home</a>
+<a class="font-['Space_Grotesk'] font-bold tracking-tight uppercase text-sm text-[#1A3A5F] border-b-2 border-[#D4AF37] pb-1 transition-all duration-300" href="#">Logbook</a>
+<a class="font-['Space_Grotesk'] font-bold tracking-tight uppercase text-sm text-slate-500 hover:text-[#D4AF37] transition-all duration-300" href="#">Archive</a>
+<a class="font-['Space_Grotesk'] font-bold tracking-tight uppercase text-sm text-slate-500 hover:text-[#D4AF37] transition-all duration-300" href="#">Signal</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="font-['Space_Grotesk'] font-bold tracking-tight uppercase text-sm text-[#1A3A5F] dark:text-blue-400 scale-95 active:scale-90 transition-transform bg-[#D4AF37]/20 px-4 py-2 rounded-sm hover:bg-[#D4AF37]/30">
+                Book a Call
+            </button>
+</div>
+</div>
+</header>
+<main class="relative h-screen w-full overflow-hidden flex pt-16">
+<!-- Primary Focus: The Atlas (Map Section) -->
+<section class="relative flex-grow h-full bg-surface-container overflow-hidden">
+<!-- Map Background -->
+<div class="absolute inset-0 opacity-40 grayscale mix-blend-multiply pointer-events-none">
+<img alt="Topographic aged paper map layout" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAaFAd2lJeILc4da0x8RN9rP9Hg4CJRhdf3Dp0VAGgRRVdtvxa7v9jlyllMLJiUOQPL9FQWDwGf8QswQOrDZLautx9g_JwkXz_qYIoyAbgT0RkEF7oVd0JaFMbOrgxk4szjV32DXsDer750w1X2WzC_-soFleSspnvG_0X_Y4nwocPySvv_a_uQM7Sxx-_mdkRyEcTz44vUj9-yoD_MGbXTYBAsMFMvxwxdyk5VdIngMCjoBOR_vmA4qEkt8wI2ZkmGzXIvOuzU0A"/>
+</div>
+<div class="absolute inset-0 paper-texture opacity-20 pointer-events-none"></div>
+<!-- Interactive Map Pins -->
+<div class="relative w-full h-full">
+<!-- Pin 1: Tokyo -->
+<div class="absolute top-[35%] left-[75%] group">
+<div class="relative cursor-pointer transition-transform duration-300 hover:scale-110">
+<span class="material-symbols-outlined text-secondary text-4xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+<div class="bg-surface-container-lowest p-4 rounded-sm shadow-xl border border-outline-variant/20 min-w-[180px]">
+<p class="font-mono text-[10px] uppercase tracking-tighter text-secondary mb-1">Station 01</p>
+<h4 class="font-headline font-bold text-primary leading-tight">Neo-Tokyo Systems</h4>
+<p class="text-xs text-on-surface-variant mt-1">Distributed Architecture</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Pin 2: Berlin -->
+<div class="absolute top-[30%] left-[48%] group">
+<div class="relative cursor-pointer transition-transform duration-300 hover:scale-110">
+<span class="material-symbols-outlined text-secondary text-4xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
+<div class="bg-surface-container-lowest p-4 rounded-sm shadow-xl border border-outline-variant/20 min-w-[180px]">
+<p class="font-mono text-[10px] uppercase tracking-tighter text-secondary mb-1">Station 02</p>
+<h4 class="font-headline font-bold text-primary leading-tight">Bauhaus Interface</h4>
+<p class="text-xs text-on-surface-variant mt-1">Experimental Typography</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Pin 3: New York (Selected State) -->
+<div class="absolute top-[42%] left-[22%] group">
+<div class="relative cursor-pointer">
+<div class="absolute inset-0 animate-ping rounded-full bg-secondary/20 duration-1000"></div>
+<span class="material-symbols-outlined text-primary text-5xl relative z-10" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+<!-- Map Coordinates Overlay -->
+<div class="absolute bottom-8 left-8 flex flex-col font-mono text-[10px] text-on-surface-variant/60 tracking-widest">
+<span>LAT: 40.7128° N</span>
+<span>LNG: 74.0060° W</span>
+</div>
+</section>
+<!-- Sidebar: Field Notes Detail Panel -->
+<aside class="w-[450px] h-full bg-surface border-l border-outline-variant/10 shadow-2xl z-20 flex flex-col overflow-y-auto">
+<div class="p-10 flex flex-col h-full">
+<!-- Header Component -->
+<div class="mb-12">
+<div class="flex items-center gap-2 mb-4">
+<span class="h-px w-8 bg-secondary"></span>
+<span class="font-mono text-xs uppercase tracking-[0.2em] text-secondary">Log Entry: 44.1</span>
+</div>
+<h2 class="font-headline text-5xl font-extrabold text-primary tracking-tighter leading-none mb-4">
+                    The Manhattan Archive
+                </h2>
+<p class="font-body text-on-surface-variant leading-relaxed text-lg">
+                    Refining the intersection of high-density data visualization and tactile, paper-like interfaces.
+                </p>
+</div>
+<!-- Asymmetric Project Info Grid -->
+<div class="space-y-10 flex-grow">
+<!-- Project Artifact -->
+<div class="relative group">
+<div class="aspect-video overflow-hidden rounded-sm bg-surface-container-high border border-outline-variant/10">
+<img alt="Brooklyn Bridge structural detail" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 scale-105 group-hover:scale-100" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDW9Zo1s3q3BuTZ2-olmVg_3Zz2zvUPTGcLlbzHL7nPpeFC9ZGEQ2U1XyhceWeFrkbpl87Csh_ZuxprkrhqT4Wh9Kh0OgG94zNGGi-tHdRX6C-21Qq-eq2fjqGrrjU-1EnANk5NpG47UKnTyA712A0IpSvPeHC0EySvJu5whPgXAyAXG1Lq0E2B1bg9kC-QK1K4tOSXlzlvhuofW9CMSlEOOMuelUUseBsd98nIBhiCgLzjLcm4KwaXJvt5ht8OsDHjzrnNW1tvdG0"/>
+</div>
+<div class="absolute -bottom-6 -right-4 bg-surface-container-lowest p-4 w-40 shadow-xl rotate-2 border border-outline-variant/10">
+<div class="w-4 h-4 bg-secondary-fixed absolute -top-2 left-1/2 -translate-x-1/2"></div>
+<p class="font-mono text-[10px] text-primary leading-tight italic">
+                            "Observed: Seamless grid alignment."
+                        </p>
+</div>
+</div>
+<!-- Technical Specs -->
+<div class="pt-8">
+<h5 class="font-headline font-bold text-sm uppercase tracking-widest text-primary mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-base">terminal</span> Technical Stack
+                    </h5>
+<ul class="space-y-3 font-body text-sm text-on-surface-variant">
+<li class="flex justify-between items-center group">
+<span>React Canvas Renderer</span>
+<span class="text-xs font-mono opacity-40 group-hover:opacity-100 transition-opacity">v.1.4.2</span>
+</li>
+<li class="flex justify-between items-center group">
+<span>CartoDB Engine integration</span>
+<span class="text-xs font-mono opacity-40 group-hover:opacity-100 transition-opacity">PRO_LICENSE</span>
+</li>
+<li class="flex justify-between items-center group">
+<span>Post-Processed Shader Effects</span>
+<span class="text-xs font-mono opacity-40 group-hover:opacity-100 transition-opacity">DX-12</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Primary Action -->
+<div class="mt-auto pt-10 border-t border-outline-variant/10">
+<button class="w-full bg-primary text-on-primary py-5 rounded-sm font-headline font-bold uppercase tracking-widest text-sm flex items-center justify-center gap-4 hover:bg-primary-container transition-all active:scale-95 group">
+                    Begin Ideating
+                    <span class="material-symbols-outlined text-secondary transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+<p class="text-center mt-4 font-mono text-[10px] text-on-surface-variant/50 uppercase tracking-tighter">
+                    Next Chapter: Technical Specifications
+                </p>
+</div>
+</div>
+</aside>
+</main>
+<!-- Updated Mobile BottomNavBar based on COMPONENTS_13 -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-safe pt-2 md:hidden bg-[#faf9f5] dark:bg-slate-900 border-t border-[#1A3A5F]/10 shadow-[0_-4px_24px_-12px_rgba(0,0,0,0.1)] z-50 rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-slate-400 tap-highlight-transparent active:scale-95" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase">Home</span>
+</a>
+<div class="flex flex-col items-center justify-center text-[#1A3A5F] bg-[#D4AF37]/10 rounded-lg px-3 py-1 tap-highlight-transparent active:scale-95 cursor-pointer">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase">Logbook</span>
+</div>
+<a class="flex flex-col items-center justify-center text-slate-400 tap-highlight-transparent active:scale-95" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase">Archive</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 tap-highlight-transparent active:scale-95" href="#">
+<span class="material-symbols-outlined">sensors</span>
+<span class="font-['Manrope'] text-[10px] font-medium uppercase">Signal</span>
+</a>
+</nav>
+<!-- Updated Footer based on COMPONENTS_13 -->
+<footer class="w-full mt-20 bg-[#1A3A5F] dark:bg-slate-950 py-12 px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="text-[#D4AF37] font-bold font-headline">AL</span>
+<p class="font-['Courier_Prime'] text-xs tracking-widest text-[#faf9f5]">
+            © 2024 Andrew Lockard — Built with Precision
+        </p>
+</div>
+<div class="flex gap-8">
+<a class="font-['Courier_Prime'] text-xs tracking-widest text-[#faf9f5] opacity-70 transition-opacity duration-300 hover:opacity-100 hover:text-[#D4AF37]" href="#">LinkedIn</a>
+<a class="font-['Courier_Prime'] text-xs tracking-widest text-[#faf9f5] opacity-70 transition-opacity duration-300 hover:opacity-100 hover:text-[#D4AF37]" href="#">GitHub</a>
+<a class="font-['Courier_Prime'] text-xs tracking-widest text-[#faf9f5] opacity-70 transition-opacity duration-300 hover:opacity-100 hover:text-[#D4AF37]" href="#">Source Code</a>
+</div>
+</footer>
+</body></html>
