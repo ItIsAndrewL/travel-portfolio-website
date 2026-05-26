@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/alockard/repos/personal-website status)",
+      "Bash(git -C /Users/alockard/repos/personal-website diff)",
+      "Bash(git -C /Users/alockard/repos/personal-website log --oneline -5)",
+      "Bash(git -C /Users/alockard/repos/personal-website add src/app/page.tsx)",
+      "Bash(git -C /Users/alockard/repos/personal-website commit -m ' *)",
+      "Bash(git -C /Users/alockard/repos/personal-website push -u origin story/1.2-design-token-verification)",
+      "Bash(gh pr create --title 'feat: verify design tokens and font utilities \\(Story 1.2\\)' --body ' *)",
+      "Bash(brew list *)",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//usr/local/bin/**)",
+      "Bash(brew install *)",
+      "Bash(export PATH=\"/opt/homebrew/bin:$PATH\")",
+      "Bash(git checkout *)",
+      "Bash(git pull *)",
+      "Bash(npm install *)",
+      "Bash(npx next *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)"
+    ]
+  }
+}

@@ -59,3 +59,36 @@ npm run dev
 # Build
 npm run build
 ```
+
+## Workflows
+
+### Branching & PRs
+
+All work must be done on a new branch — never commit directly to `main`. When work is complete:
+
+1. Create a branch from `main` (e.g., `feature/description`, `story/1.3-component-name`, `fix/bug-description`)
+2. Commit changes to the branch
+3. Push the branch and open a PR to `main` via `gh pr create`
+4. Andrew will review and modify the PR before merging
+
+### Reviewing a PR from a GitHub URL
+
+To gain context on an existing PR (e.g., `https://github.com/ItIsAndrewL/travel-portfolio-website/pull/##`):
+
+```bash
+# View PR summary, body, and metadata
+gh pr view ## --json title,body,state,headRefName,baseRefName,files,additions,deletions
+
+# View the full diff
+gh pr diff ##
+
+# List changed files
+gh pr view ## --json files --jq '.files[].path'
+
+# Read PR comments/review feedback
+gh api repos/ItIsAndrewL/travel-portfolio-website/pulls/##/comments
+
+# Check out the PR branch locally to test
+gh pr checkout ##
+```
+Replace `##` with the PR number from the URL.
